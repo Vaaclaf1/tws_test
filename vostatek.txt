@@ -1,0 +1,18 @@
+1. rozdíl mezi GET a POST
+
+$_GET je pole proměnných předaných aktuálnímu skriptu prostřednictvím parametrů dotazu v URL.
+
+$_POST je pole proměnných předaných aktuálnímu skriptu prostřednictvím metody HTTP POST.
+
+
+
+
+2. jednotky v css
+px, rem, %, s, pt
+
+
+
+3. 
+neblokuje vykreslování stránky
+
+<script src="script.js"defer></script.
