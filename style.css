@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+input[type=text], textarea, select {
+    border-radius: 25px;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+}
+
+input[type=radio] {
+    margin-right: 25px;
+    transform: scale(1.2);
+}
+
+input[type=submit] {
+    background-color: #04AA6D;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+input[type=submit]:hover {
+    background-color: #45a049;
+}
+
+
+.container {
+    border-radius: 25px;
+    background-color: #f2f2f2;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.success {
+    background-color: #ddffdd;
+    border-left: 25px solid #04AA6D;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.komentar-box {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+    overflow: hidden;
+}
+
+.komentar-box:last-child {
+    border-bottom: none;
+}
+
+.stars {
+    color: #ff9800;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.date {
+    color: #888;
+    font-size: 12px;
+    float: right;
+}
+
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    input[type=submit] {
+        padding: 15px 20px;
+        font-size: 18px;
+    }
+}
